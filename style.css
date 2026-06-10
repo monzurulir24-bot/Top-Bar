@@ -1,0 +1,99 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#eef2f7;
+}
+
+.navbar{
+    background:#ffffff;
+    padding:0 20px;
+    border-bottom:1px solid #e6e6e6;
+}
+
+.menu{
+    list-style:none;
+    display:flex;
+    gap:5px;
+}
+
+.menu > li{
+    position:relative;
+}
+
+.menu > li > a{
+    display:block;
+    padding:16px 14px;
+    text-decoration:none;
+    color:#2c3e50;
+    font-weight:600;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.menu > li:hover > a{
+    color:#1e88e5;
+}
+
+/* Simple dropdown */
+.sub{
+    position:absolute;
+    top:100%;
+    left:0;
+    background:#fff;
+    min-width:200px;
+    border-radius:6px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(10px);
+    transition:0.25s ease;
+    display:flex;
+    flex-direction:column;
+}
+
+.dropdown:hover .sub{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+}
+
+.sub a{
+    padding:10px 12px;
+    text-decoration:none;
+    color:#333;
+    font-size:13px;
+    transition:0.2s;
+}
+
+.sub a:hover{
+    background:#f3f6fb;
+    color:#1e88e5;
+}
+
+/* Mega menu */
+.mega-menu{
+    position:absolute;
+    top:100%;
+    left:0;
+    width:650px;
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    padding:15px;
+    border-radius:8px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(10px);
+    transition:0.3s ease;
+}
+
+.mega:hover .mega-menu{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
